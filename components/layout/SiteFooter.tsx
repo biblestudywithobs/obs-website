@@ -42,6 +42,10 @@ export function SiteFooter() {
         </div>
 
         <div className="text-cream/45 flex flex-wrap items-center justify-between gap-[14px] pt-7 text-[12.5px]">
+          <p className="basis-full text-[12.5px] leading-[1.6]">
+            Bible with OBS (Open Bible School) is a registered charity, Charity ID 10017863.
+            biblestudywithobs.com is its official website.
+          </p>
           <span>© 2026 Open Bible School. All rights reserved.</span>
           <div className="flex gap-[18px]">
             <a
